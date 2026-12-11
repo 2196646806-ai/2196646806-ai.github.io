@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>熬夜谜题</title>
+    <style >
+    .box{
+      width:400 px
+      height:150 px
+      border-radius: 10px 10px 10px 10px ;
+      border: color:pink;
+    }
+    .picture img{
+      width: 200px;
+      height: 200px;
+      border: 2px solid color:pink;
+    }
+#box{
+text-align: center;
+}
+#reason{
+  color:gray;
+  margin: 20px 0;
+  padding: 10px;
+  border: 1px dashed #666;
+  text-align: center;
+}
+#game{
+  color:blue;
+  background-color: yellow;
+  margin: 20px 0;
+  border: 1px ;
+  text-align: center;
+  box-shadow: 8px 8px 5px #444444;
+
+}
+#tip{
+    color: gray;
+    font-family: monospace;
+    }
+
+    </style>
+  </head>
+  <script>
+  var answer = ["猫","小猫","猫咪","cat"];
+  var reason = "馍一熬喵～";
+
+  function sayHello(){
+    var response=prompt("馒头熬夜会变成什么呢？")
+
+    if(response=answer){
+    alert("恭喜你回答正确啦！");}
+    else{
+    alert("很遗憾回答错误～再思考一下吧～");}
+    }
+
+
+
+  function showAnswer() {
+        var box = document.getElementById("reason");
+        box.innerText = "答案：" + answer + "，原因：" + reason;
+        box.style.color = "green";}
+
+  </script>
+  <body style='background-color:lavender;'>
+    <h1 style =' text-align: center;'>Staying up Late Puzzle </h1>
+
+    <div class="box" id="box">
+    <h2 id="game">click the button to have fun.</h2>
+    <button onclick="sayHello()">开始猜谜</button>
+    <button onclick="showAnswer()">揭晓答案</button>
+    </div>
+    <div class="picture">
+        <img src="xiaomao.jpg">
+        <p id="tip">This is a little tip.</p>
+      </div>
+    <p id="reason">Waiting for the answer.</p>
+
+  </body>
+</html>
